@@ -11,6 +11,7 @@ Trigger when the user asks for AI video, CGI, cinematic advertising, a reusable 
 - Root AGENTS.md and the target project's own instructions, README, brand rules and privacy policy.
 - docs/higgsfield-previs/README.md, METHODS.md, RECIPES.md and OPERATIONS.md.
 - tools/previs/README.md for actual commands and implementation limits.
+- For realistic ads, product interactions, actor performance and multi-shot continuity, also read [the storyboard-first commercial extension](../../../docs/higgsfield-previs/REALISTIC_COMMERCIAL.md). Apply it within this same skill and approval contract.
 - Public examples are fictional; never copy private project content into this public repo. When working in another repository, put its production files in that repo only when explicitly authorized, otherwise use a private local workspace.
 
 ## Agent execution contract
