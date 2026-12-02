@@ -43,3 +43,7 @@ Blender yerel hesaplama yapar; eklentideki bulut üretimleri kredi tüketebilir.
 - [Blender](https://www.blender.org/download/), [Remotion lisans koşulları](https://www.remotion.dev/docs/license), [FFmpeg](https://ffmpeg.org/), [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve).
 
 Bu açık depoya özel proje belgeleri, kişisel fotoğraflar, gerçek müşteri verileri, gizli anahtarlar veya üçüncü taraf eğitim transkriptinin tamamı eklenmez.
+
+## Motion graphics — dört üretim rotası
+
+Genel ve tekrar kullanılabilir [Fable 5.2 vaka uyarlaması](https://github.com/Mert-Oezdemir/video-uretim-atolyesi/blob/main/integrations/motion-design/STAGED-MOTION-WORKFLOW.md) Video Üretim Atölyesi'nde tutulur. 2D explainer, talking-head, kod tabanlı 3D ürün ve launch için varlık/tasarım onayı, düşük/yüksek çözünürlük açı ayrımı, görüntü kilidi, katmanlı revizyon ve kareye senkron ses kuralları uygulanır. `staged_motion.py` yalnız offline plan, bütçe ve kanıt kontrolüdür; sağlayıcıya bağlanmaz. [İlgili PR ve test kaydı](https://github.com/Mert-Oezdemir/video-uretim-atolyesi/pull/4). Gerçek cihaz ve bulut pilotları bu deponun mevcut backlog ve açık onay kapılarına bağlıdır; özel veri burada tutulmaz.
