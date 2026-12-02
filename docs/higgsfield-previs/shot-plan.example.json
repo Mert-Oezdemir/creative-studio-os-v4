@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "project_id": "demo-beverage",
+  "status": "unapproved_example",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "duration_seconds": 15
+  },
+  "references": [
+    {
+      "id": "motion",
+      "role": "camera_and_object_timing",
+      "path": "local/previs.mp4",
+      "approved_for_upload": false
+    },
+    {
+      "id": "product",
+      "role": "product_appearance",
+      "path": "local/product.png",
+      "approved_for_upload": false
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "start_seconds": 0,
+      "end_seconds": 2,
+      "action": "fruit drop",
+      "camera": "macro"
+    },
+    {
+      "id": "S02",
+      "start_seconds": 2,
+      "end_seconds": 4,
+      "action": "can rise",
+      "camera": "dolly"
+    },
+    {
+      "id": "S03",
+      "start_seconds": 4,
+      "end_seconds": 6,
+      "action": "can segments separate",
+      "camera": "orbit"
+    },
+    {
+      "id": "S04",
+      "start_seconds": 6,
+      "end_seconds": 9,
+      "action": "ice motion",
+      "camera": "tracking"
+    },
+    {
+      "id": "S05",
+      "start_seconds": 9,
+      "end_seconds": 12,
+      "action": "fruit ring",
+      "camera": "orbit"
+    },
+    {
+      "id": "S06",
+      "start_seconds": 12,
+      "end_seconds": 15,
+      "action": "centered product",
+      "camera": "static"
+    }
+  ],
+  "generation": {
+    "surface": "web",
+    "model": "verify current reference-to-video model",
+    "resolution": "verify",
+    "variants": 1,
+    "max_attempts": 1,
+    "quoted_credits": null,
+    "max_credits": null,
+    "approved": false,
+    "submit": false
+  },
+  "review": {
+    "status": "pending",
+    "actual_credits": null,
+    "output_hash": null
+  }
+}
