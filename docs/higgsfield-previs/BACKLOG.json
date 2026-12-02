@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-02",
+  "scope": "Generic public toolkit only; private project-specific findings remain in authorized private target.",
+  "status_values": [
+    "pending",
+    "in_progress",
+    "blocked",
+    "not_applicable",
+    "done"
+  ],
+  "tasks": [
+    {
+      "id": "CS-01",
+      "priority": "P0",
+      "title": "Audit full starter archive and repository completeness",
+      "dependencies": [],
+      "status": "pending",
+      "action": "Locate original Creative_Studio_OS_V4_Public_Repo_Ready.zip in authorized local files or original conversation; inspect file list, hashes, licenses and compare with current git tree. Never overwrite newer work or fabricate missing originals.",
+      "acceptance": "Inventory with actual paths/hashes; every missing original explicitly identified; public-safe files only transferred after rights review.",
+      "evidence": [],
+      "blocker": null
+    },
+    {
+      "id": "CS-02",
+      "priority": "P0",
+      "title": "Run native Node CLI and test suite",
+      "dependencies": [],
+      "status": "pending",
+      "action": "Run node --test tools/previs/plan.test.mjs and list/init/validate/handoff/doctor on Node 20+; use temporary directory; fix observed failures and add regression cases.",
+      "acceptance": "Exact commands, exit codes, versions, test counts; malformed inputs rejected; no cloud calls.",
+      "evidence": [],
+      "blocker": null
+    },
+    {
+      "id": "CS-03",
+      "priority": "P0",
+      "title": "Real Blender orbit pilot and media verification",
+      "dependencies": [],
+      "status": "pending",
+      "action": "Use trusted installed Blender and tools/previs/blender_orbit.py in empty directory, render 120 frames, encode FFmpeg, inspect preview.",
+      "acceptance": "Editable blend, 120 readable frames, 5s 24fps MP4 with correct dimensions and actual ffprobe report; visual inspection documented.",
+      "evidence": [],
+      "blocker": null
+    },
+    {
+      "id": "CS-04",
+      "priority": "P1",
+      "title": "Strengthen plan schema and evidence validation",
+      "dependencies": [
+        "CS-02"
+      ],
+      "status": "pending",
+      "action": "Audit plan.mjs against runbook; improve typed schema, placeholder detection, path and symlink checks when reading actual files, per-shot handoff, reference hashes, scope-aware budget recording, malformed input tests. No automatic cloud submit.",
+      "acceptance": "Versioned schema, tests for adversarial and ordinary inputs, backwards compatibility or explicit migration, no stored flag treated as consent.",
+      "evidence": [],
+      "blocker": null
+    },
+    {
+      "id": "CS-05",
+      "priority": "P1",
+      "title": "Build reusable Blender scene engine for remaining motion presets",
+      "dependencies": [
+        "CS-03",
+        "CS-04"
+      ],
+      "status": "pending",
+      "action": "Implement data-driven local fixed templates for corridor, dialogue, camera-choreography, hypermotion, style-reuse, paper-collage and card-portal. For app-demo use actual screen recording or safe local UI mock labeled as concept; do not force Blender.",
+      "acceptance": "Each template has editable scene or appropriate local alternative, deterministic shot timing, test preview, actual rendering/inspection evidence. Dialogue must preserve axis; style-reuse keeps camera structure.",
+      "evidence": [],
+      "blocker": null
+    },
+    {
+      "id": "CS-06",
+      "priority": "P1",
+      "title": "Automate private project packet and manifest creation",
+      "dependencies": [
+        "CS-04"
+      ],
+      "status": "pending",
+      "action": "Create safe initializer, asset manifest with real paths/rights/hashes, storyboard, handoff and review templates. Refuse overwrite and path traversal; keep project media out of public repo.",
+      "acceptance": "Fresh workspace initialized; file existence and hashes verified; missing inputs flagged; tests cover escape/overwrite.",
+      "evidence": [],
+      "blocker": null
+    },
+    {
+      "id": "CS-07",
+      "priority": "P1",
+      "title": "Connect local asset and post-production tools",
+      "dependencies": [
+        "CS-04",
+        "CS-06"
+      ],
+      "status": "pending",
+      "action": "Inspect actual ComfyUI/Asset Forge, FFmpeg, Remotion and transcription capabilities. Implement least-dependency adapters, optional doctor checks and per-format outputs; keep provider keys local.",
+      "acceptance": "Real local sample or explicit blocked dependency; correct resolution, duration, captions and metadata; no invented tool names.",
+      "evidence": [],
+      "blocker": null
+    },
+    {
+      "id": "CS-08",
+      "priority": "P1",
+      "title": "Verify official Higgsfield reference workflow and run capped A/B pilot",
+      "dependencies": [
+        "CS-03",
+        "CS-04"
+      ],
+      "status": "pending",
+      "action": "Verify current UI/model/credit quote and reference roles. Prepare two comparable pilot inputs, obtain explicit file and destination permission and spend approval; manual submit only.",
+      "acceptance": "Recorded approvals, settings, actual outputs and net credits, comparison against quality rubric. If permission absent, leave handoff ready and blocked.",
+      "evidence": [],
+      "blocker": null
+    },
+    {
+      "id": "CS-09",
+      "priority": "P2",
+      "title": "Validate complete public release",
+      "dependencies": [
+        "CS-01",
+        "CS-02",
+        "CS-03"
+      ],
+      "status": "pending",
+      "action": "Reconcile PUBLIC_RELEASE.md, run available assetlint/Python and Node tests, verify gallery links/assets/accessibility and media rights. Keep newer files; don't publish restricted materials.",
+      "acceptance": "Original archive reconciled or exclusions documented, exact checks and release status; licensing decisions only with owner authorization.",
+      "evidence": [],
+      "blocker": null
+    },
+    {
+      "id": "CS-10",
+      "priority": "P2",
+      "title": "Design agent-facing UI only if justified",
+      "dependencies": [
+        "CS-04",
+        "CS-06",
+        "CS-07"
+      ],
+      "status": "pending",
+      "action": "Review recurring workflow bottlenecks, reuse existing components first; propose or implement scoped UI for project, shots, references, status and local preview, never auto-charge.",
+      "acceptance": "Real workflow need, tested UI and keyboard accessibility, no false progress or sensitive data leak.",
+      "evidence": [],
+      "blocker": null
+    }
+  ]
+}
