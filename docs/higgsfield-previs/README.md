@@ -5,6 +5,7 @@
 ## Başlangıç
 - [Teknik eğitim ve yöntemler](METHODS.md)
 - [Üretim reçeteleri ve promptlar](RECIPES.md)
+- [Gerçekçi AI reklamları: storyboard, referans kilidi, oyunculuk ve kredi kontrollü revizyon](REALISTIC_COMMERCIAL.md) — mevcut ajan becerisinin reklama özel uzantısı; yeni bağımlılık veya bulut çağrısı yok.
 - [Kredi bütçesi, kalite, deney ve güvenlik](OPERATIONS.md)
 - [Örnek sahne planı](shot-plan.example.json)
 - [Stüdyo kalite kapıları](../QUALITY_GATES.md)
