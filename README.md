@@ -45,3 +45,7 @@ Nine editable content presets, a deterministic v2 plan validator and manual hand
 node tools/previs/cli.mjs list
 node --test tools/previs/plan.test.mjs
 ```
+
+## Continuing implementation
+
+[Open work backlog](docs/higgsfield-previs/BACKLOG.json) · [Completion protocol](docs/higgsfield-previs/COMPLETION_PROTOCOL.md) · [Project gap audit template](docs/higgsfield-previs/PROJECT_AUDIT_TEMPLATE.md). These track remaining work and instruct authorized agents to discover, prioritize, implement and verify project-specific gaps. Pending tasks are not completed features.
