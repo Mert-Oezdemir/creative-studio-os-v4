@@ -30,3 +30,7 @@ python3 -m http.server 8765
 ```
 
 _Initial GitHub bootstrap: 23 November 2026._
+
+## Local-first Higgsfield + Blender workflow
+
+See the [production playbook](docs/higgsfield-previs/README.md) for camera blocking, AI reference-video workflows, reusable shot templates, credit approval and quality checks. This is a documented workflow and example shot plan, not a validated live integration.
