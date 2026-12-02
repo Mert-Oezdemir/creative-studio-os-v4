@@ -10,3 +10,6 @@ Keep all agent instructions consistent; do not duplicate the canonical skill. Ne
 
 ## Continue and complete missing work
 For an authorized implementation/continuation task, read [completion protocol](docs/higgsfield-previs/COMPLETION_PROTOCOL.md), [backlog](docs/higgsfield-previs/BACKLOG.json) and [project audit template](docs/higgsfield-previs/PROJECT_AUDIT_TEMPLATE.md). Inspect actual files and environment, identify additional project-specific gaps, choose feasible work by dependency and priority, implement/test rather than merely propose, update status with evidence and push only when authorized. Complete independent safe tasks if another is blocked. Never transfer private project details here or bypass existing approval rules. A backlog is not a background automation.
+
+## Ready-to-use agent prompt
+See [START_AGENT_TR.md](docs/higgsfield-previs/START_AGENT_TR.md) for the full Turkish continuation command. The skill, target privacy policy and completion protocol still apply.
