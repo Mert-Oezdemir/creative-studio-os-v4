@@ -34,3 +34,14 @@ _Initial GitHub bootstrap: 23 November 2026._
 ## Local-first Higgsfield + Blender workflow
 
 See the [production playbook](docs/higgsfield-previs/README.md) for camera blocking, AI reference-video workflows, reusable shot templates, credit approval and quality checks. This is a documented workflow and example shot plan, not a validated live integration.
+
+## Agent-ready production skill
+
+[Agent instructions](AGENTS.md) · [Canonical skill](.agents/skills/higgsfield-previs/SKILL.md) · [Runbook](docs/higgsfield-previs/AGENT_RUNBOOK.md) · [Local toolkit](tools/previs/README.md).
+
+Nine editable content presets, a deterministic v2 plan validator and manual handoff generator, tests, and a fixed five-second Blender orbit pilot. No cloud calls or automatic uploads. Other presets require an authorized Blender operator; real Blender smoke test pending.
+
+```sh
+node tools/previs/cli.mjs list
+node --test tools/previs/plan.test.mjs
+```
