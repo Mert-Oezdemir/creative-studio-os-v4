@@ -26,3 +26,6 @@ Trigger when the user asks for AI video, CGI, cinematic advertising, a reusable 
 
 ## Output contract
 Use the structure in docs/higgsfield-previs/AGENT_RUNBOOK.md. Store a plan JSON, storyboard, reference manifest, preview, handoff, review and delivery report. Missing files remain explicitly pending. Local stages are safe defaults; approval-dependent stages stop rather than invent results. Use only authorized local directories and bounded commands; don't run arbitrary downloaded code or weaken MCP sandbox.
+
+## Continuation and autonomous gap discovery
+When asked to implement, improve, or finish a project, apply docs/higgsfield-previs/COMPLETION_PROTOCOL.md and BACKLOG.json. Use PROJECT_AUDIT_TEMPLATE.md to discover new project-specific gaps, decide which are necessary, implement feasible authorized tasks, verify and record evidence in the target's own repository/workspace. Continue independent work despite blockers; honor all existing privacy and cost gates. Do not stop at a list of suggestions when local implementation is possible. Do not report pending work as completed or assume the skill runs unattended.
