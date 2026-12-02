@@ -125,3 +125,131 @@ Acceptance gates in addition to existing studio policy:
 “Önce AGENTS.md ve higgsfield-previs SKILL.md dosyasını oku. Bu reklam uzantısını uygula. Hedef projenin mevcut brief, marka, lisans, ortam ve güvenlik kurallarını incele; mevcut v2 planı ve özel proje paketini kullan. Senaryoyu zamanlı, isimli shot list'e böl; storyboard ile eşleştir; karakter/mekân/ürün/aksesuar referanslarını sürümle ve kilitle; oyunculuk ve fiziksel hareketleri başlangıç–bitiş durumlarıyla tarif et. Uygun yerel taslak veya Blender bloklama varsa kullan. Gerçek UI'da modeli ve fiyatı doğrulamadan, yükleme ve harcama için açık onay almadan dış üretim yapma. Hataları referans/prompt/kurgu kök nedenine göre düzelt; en iyi çekimleri seç ve ürün planını sabit tut. Gerçek çıktı ve test yoksa pending olarak raporla. Ana projeye veya kamuya açık repoya özel varlık, anahtar, kaynak transkript veya yetkisiz dosya ekleme.”
 
 No new skill duplicate, runtime dependency or public example media. This extension does not resolve the existing backlog or imply provider/Blender testing.
+
+
+## 8. Practical production workbook / Uygulama çalışma sayfası
+
+Added 2026-12-03 after a second source and repository audit. These are original operational worksheets, not the author's downloadable skills or prompts. Fill them in the **existing private project packet** (AGENT_RUNBOOK.md); do not create a competing plan format, commit private assets, or treat blank fields as evidence. English prompt text is illustrative; production notes may be Turkish. Existing v2 validator and approval gates remain authoritative.
+
+### 8.1. Planning checklist and decision log
+
+- [ ] **00_brief/brief.md:** brand/product, actual verified claims, audience, platform, aspect, target runtime, hook/escalation/payoff/CTA, approved product states, art direction, rights, exclusions, intended audio, ceiling and acceptance.
+- [ ] **01_research/sources.md:** source URL, inspected portion, date, license/consent, what remains unavailable. Separate observed facts from creative decisions.
+- [ ] **02_plan/plan.json + storyboard.md:** existing v2 plan with stable shot IDs; each panel matches shot size, screen direction, duration, visible action and end state. Include only actions that fit their duration; test difficult choreography in local previs. Use a single shared style prefix with per-scene motivated-light exceptions.
+- [ ] **03_assets/manifest.json:** select cast and room together, verify material/lighting match; save face/front/back cast views on neutral gray; lock character, wardrobe, location, product, props and optional voice; add state variants and correct geometry before video. Record actual file paths, roles, hashes and rights.
+- [ ] **04_previs/**: if needed, editable scene or cheap animatic verifies layout, camera and action. If unavailable, explicitly mark pending rather than invent media.
+- [ ] **05_handoff/**: per-sequence prompt with stable shot names, attachments and role mapping; verify actual supported model/limits and quote, then ask for exact upload/spend approval.
+- [ ] **06_generation/**: one approved pilot before expansion, review whole motion and keyframes. Track actual cost and rejected/accepted takes; correct root cause rather than blindly regenerate.
+- [ ] **07_edit/**: choose usable ranges by shot ID across takes, match direction/pose/color/audio; local typography, audio and grade; clean packshot held for legibility.
+- [ ] **08_delivery/ + 09_review/**: inspect actual export, claims, rights, brand, continuity, audio, captions, delivery dimensions and duration; record tests, blockers and actual credits. No final status without evidence.
+
+### 8.2. Layout map and continuity ledger (storyboard.md)
+
+Sketch a top-down layout on paper or with existing local tools. For each location lock entrance(s), furniture/product anchors, actor path, camera positions, line of action, practical/window light and allowed alternate angles. Mark world left/right separately from screen left/right. If crossing the axis intentionally, establish geography with a neutral or wide shot. Where product handling matters, also draw hinge/pump/door/handle positions. A still showing two walls helps reveal layout, but does not guarantee accurate unseen geometry.
+
+Example (fictional tabletop product; not a reproduction of the tutorial):
+
+```text
+ROOM_A_V1 (top-down; schematic, not measured)
+                 window / soft key
+   +------------------------------------+
+   |                       table        |
+   |                       [product]    |
+   |                       HERO ->      |
+   |    entrance                        |
+   |   C1 (medium)      C2 (insert)      |
+   +------------------------------------+
+C1 and C2 stay on the same side of the action axis.
+Product lid hinge is on the far side; actor opens with right hand.
+```
+
+| Boundary | Identity/wardrobe | Actor and eyeline | Product/prop state | Camera/axis/light | Evidence / decision |
+|---|---|---|---|---|---|
+| Shot A end -> B start | HERO_A_V1 | right hand reaches lid, looking down | closed, upright, logo forward | same axis, window key | compare actual frames |
+| Shot B end -> C start | same | hand releases lid, looks at result | open, hinge attached | compatible screen direction | reject if lid vanishes |
+| Shot C -> D | intentional cut | hero may leave frame | separate approved sealed hero package | clean studio setup | explicit reset, not continuity error |
+
+For a transformation, name each state (e.g. PROP_BEFORE_V1 and PROP_AFTER_V1) and define the transition that connects them. Never require two mutually incompatible states in a single reference slot without explicit supported role mapping.
+
+### 8.3. Reusable asset prompt cards (original)
+
+Each card is a starting point; replace placeholders, attach authorized real source files where applicable, and inspect outputs. It does not request any generation automatically.
+
+| Role | Prompt card |
+|---|---|
+| Cast contact sheet | Three consistent views of [character]: natural facial close-up, full-body front and full-body rear, neutral mid-gray seamless background, soft even light, realistic skin texture, same hair, proportions, clothing and shoes, [subtle expression]. No wardrobe or identity changes between views. |
+| Wardrobe/state edit | Keep face, body proportions, pose, view layout and lighting of [approved cast]. Change only [wardrobe or intended state]; use plain fabric or a stable coarse pattern. Preserve identity; reject unintended alterations. |
+| Location | Photographic 3/4 view of [room] showing coherent floor plan, two walls, entrance and fixed furniture, [time, light source/direction, palette, materials]. Match the existing apartment/style reference without copying incompatible furniture layout. |
+| Product/prop sheet | Consistent front/side/rear and mechanism detail of [authorized product]. Preserve actual dimensions, closure, finish, logo location, texture and color. Show closed/open or before/after states as separate versions. Do not invent real-world product claims. |
+| Targeted frame repair | Use [frame version]. Correct only [defect] at the same position, scale, perspective, lighting and depth of field; keep unrelated composition unchanged. Compare the edit with original before approving it. |
+| Packshot | Approved product upright and intact, accurate geometry/label, clean background and controlled reflections. Subtle camera approach followed by a steady hold; no unintended leakage, deformation or rotation. Add actual logo/CTA in local post where precision is required. |
+
+Selection rubric for candidate pairs: identity distinctness, skin/highlight quality, natural expression, plausible scale/perspective, matching light direction/color, spatial legibility, prop mechanics, rights. Use 0–2 per dimension and agree a threshold before the pilot; any hard failure overrides score. This rubric is an adaptation, not a benchmark from the source.
+
+### 8.4. Worked fictional sequence (storyboard-to-prompt)
+
+An original, 8-second four-shot product demonstration; generic reusable container, no medical or performance claim. It illustrates prompt construction, not a generated video, v2 plan file or supported provider setting. Use the existing CLI to initialize the real project and verify actual duration limits before choosing a model.
+
+| Shot | Time | Framing/action | Observable acting / continuity | Acceptance |
+|---|---|---|---|---|
+| A | 0–2 s | Medium 3/4: actor notices closed container, right hand reaches | Brief curious glance, restrained lean | hand approaches from established side |
+| B | 2–4 s | Insert: finger lifts hinged lid | same reach continues; lid rotates away | hinge stays attached, container stable |
+| C | 4–6 s | Medium 3/4: actor releases lid and inspects interior | pause, small eyebrow lift, then restrained smile | same actor/wardrobe, open state, eye-line |
+| D | 6–8 s | Separate sealed product packshot, subtle push then hold | intentional cut to separately approved closed unit | label legible, no unintended movement |
+
+```text
+SEQUENCE: DEMO_CONTAINER / R1
+STYLE PREFIX: grounded naturalistic commercial, motivated soft window light,
+neutral palette, realistic skin and tactile materials; controlled highlights.
+REF ROLES: HERO_A_V1 identity/wardrobe; ROOM_A_V1 geometry/light;
+PRODUCT_CLOSED_V1 shape/label; PRODUCT_OPEN_V1 hinge state.
+Map these names to actual attached reference slots only if the UI supports them.
+A [0–2s] Medium 3/4, fixed. Start: closed upright container on table,
+actor looking down. Notice it, then reach with right hand. End: fingertips at lid.
+B [2–4s] Insert, same side of axis; continue reach. Finger lifts hinged lid;
+lid pivots and stays attached. End: open container, hand near lid.
+C [4–6s] Medium 3/4. Start in same open state. Actor releases lid, checks
+interior, pauses and gives a slight satisfied smile. End: open container stable.
+D [6–8s] Deliberate separate cut to approved sealed product. Small controlled
+push followed by steady hold. Preserve silhouette and label; no deformation.
+Sound: quiet room tone, optional authorized lid click; no unapproved speech.
+```
+
+For a real prompt, distinguish camera direction from character action and state the start/end pose, hand, prop and screen direction at every cut. Avoid contradictory adjectives and needless lens settings. If two seconds are insufficient for a physical beat, revise the storyboard and timeline before attempting video; preserve the shot ID and increment prompt revision.
+
+### 8.5. Attempt and editing records (existing packet)
+
+Use the existing attempts.jsonl as the generation history. The following is a documentation example only, **not a new schema or approval**. Record real values when available and never manufacture costs, paths, timestamps or accepted takes.
+
+```json
+{"sequence_id":"DEMO_CONTAINER","shot_ids":["A","B","C","D"],"prompt_revision":"R1","reference_ids":["HERO_A_V1","ROOM_A_V1","PRODUCT_CLOSED_V1","PRODUCT_OPEN_V1"],"surface":null,"model":null,"quote_credits":null,"actual_credits":null,"approval_ref":null,"output_path":null,"review_status":"planned","defects":[],"accepted_ranges":[]}
+```
+
+Review each actual take against the storyboard:
+| Shot ID | Take / source range | Accept / reject | Defect and root cause | Repair / next version | Final timeline |
+|---|---|---|---|---|---|
+| A | pending | pending | not inspected | pending | 0–2 s target |
+| B | pending | pending | not inspected | pending | 2–4 s target |
+| C | pending | pending | not inspected | pending | 4–6 s target |
+| D | pending | pending | not inspected | pending | 6–8 s target |
+
+If a shared reference or instruction fails across several takes, pause that sequence. Inspect source image, then prompt contradiction, then available model controls. If defect is isolated, prefer an alternate acceptable range or local edit. For matching-action cuts compare the last accepted frame and next first frame, motion vector, hand/object contact, cut timing, scale and color. For critical text, reserve a clean surface and composite approved typography; do not repeatedly pay for random text fixes.
+
+Budget decision before each proposed batch: known observed cumulative actual credits + current quoted batch credits <= explicitly authorized ceiling. For multiple variants use the actual displayed total, not an assumed per-second rate. Unknown inputs block generation. Track stills/video/audio/other separately, distinguish accepted final seconds from generated seconds, and report cost per accepted second only after actual selection. Never infer monetary equivalence from tutorial credits.
+
+### 8.6. Source completeness audit and outstanding items
+
+| Source component | Status after recheck |
+|---|---|
+| Supplied timestamped transcript (00:00–21:50) | Reviewed against sections 1–7 and this workbook; practical lessons mapped without republishing transcript. |
+| Public YouTube description | Secondary indexed copies confirm connected shot list, style prefix, named prompts, layout map, and multiple takes; no exact downloadable prompt content verified. |
+| Higgsfield blog (clean URL and shared short redirect) | Title/landing navigation retrievable; article text and asset/download links not retrievable in the available web and alternate extraction. |
+| Original Seedance Prompt Writer and Acting Director skill files | Not obtained; independent prompt and acting worksheets above and in sections 3–4 are explicitly adaptations. |
+| Exact assets and all original generation prompts | Not obtained; link to original source, do not recreate as if exact or claim import. |
+| Voice creation details | Transcript only announces voice; no substantive settings/workflow supplied. Use existing approved audio route. |
+| Browser extension, MCP account, plan pricing | Mentioned by creator but not installed, connected or tested by this audit; no entitlement, pricing or savings assumed. |
+| Real generation, output and credit use | Not attempted; documentation-only change, no upload or spending. |
+
+The tutorial's 5,800 credits include failed tests and revisions. Its three prompt groups are not three total generation attempts. Its historical initial image batch price is not a current quote. The supplied transcript describes Seedance 2.5 while indexed video description mentions 2.0: keep both as source observations and use the currently supported model/mode only after checking. Do not mark missing original files or live integration as complete.
+
+If the original article or skill files are later accessible, compare their version and rights against this guide, record meaningful differences, and amend this canonical extension instead of installing a duplicate skill or overwriting newer work.
